@@ -1,0 +1,19 @@
+{
+  "name": "codebase-qa-slack-bot",
+  "version": "1.0.0",
+  "description": "GitHub codebase Q&A bot via Claude Managed Agents + Slack",
+  "scripts": {
+    "setup": "ts-node setup.ts",
+    "start": "ts-node runtime.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "@slack/bolt": "^3.21.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
